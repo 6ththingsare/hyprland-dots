@@ -1,10 +1,9 @@
 hi! this is my hyprland dots in red colors
 
-![Uploading изображение.png…]()
 
 ### how to install:
 ```bash
-git clone https://github.com
+git clone https://github.com/6ththingsare/hyprland-dots
 cd hyprland-dots
 ./install.sh
 ```
