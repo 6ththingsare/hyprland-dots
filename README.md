@@ -1,15 +1,19 @@
-hi! this is my hyprland dots in red colors 
+hi! this is my hyprland dots in red colors
 
-how to install:
-
-git clone https://github.com/6ththingsare/hyprland-dots
+### how to install:
+```bash
+git clone https://github.com
 cd hyprland-dots
 ./install.sh
+```
 
+```text
 super = alt
 alt = super
+```
 
-keybinds:
+### keybinds:
+```text
 alt + 1 2 3 4 5 6 7 8 9 0 = workspaces
 alt + shift + 1 2 3 4 5 6 7 8 9 0 = move window to workspace
 alt + left / right = switch workspace
@@ -35,3 +39,4 @@ alt + esc = wlogout
 alt + lmb / rmb = move / resize window
 alt + shift + s (win+shift+s) = area screenshot to clipboard
 print = fullscreen screenshot
+```
