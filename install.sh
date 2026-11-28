@@ -1,6 +1,6 @@
 #!/bin/bash
 
-REPO_URL="https://github.com/6ththingsare/hyprland-dots/tree/master"
+REPO_URL="https://github.com/6ththingsare/hyprland-dots.git"
 TEMP_DIR="/tmp/hyprland-dots-install"
 
 echo "==> Клонируем конфиги..."
