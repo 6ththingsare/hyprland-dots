@@ -7,7 +7,8 @@ cd hyprland-dots
 ./install.sh
 ```
 
-```text
+### !important!
+```
 super = alt
 alt = super
 ```
