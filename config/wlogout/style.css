@@ -1,0 +1,55 @@
+* {
+    background-image: none;
+    box-shadow: none;
+    font-family: "JetBrainsMono Nerd Font", sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+window {
+    background-color: rgba(16, 16, 18, 0.82);
+}
+
+button {
+    color: #e86868;
+    background-color: #3d2023;
+    border: 2px solid #e86868;
+    border-radius: 18px;
+    background-repeat: no-repeat;
+    background-position: center 38%;
+    background-size: 26%;
+    margin: 14px;
+    padding-top: 90px;
+    box-shadow: 0px 0px 0px 6px #26272a, 0px 0px 0px 7px #000000;
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+button:focus,
+button:active,
+button:hover {
+    background-color: #54282d;
+    border-color: #ff7b7b;
+    color: #ff8c8c;
+    box-shadow: 0px 0px 0px 6px #26272a, 0px 0px 0px 7px #e86868;
+}
+
+/* Стандартные системные иконки wlogout */
+#lock {
+    background-image: image(url("/usr/share/wlogout/icons/lock.png"));
+}
+
+#logout {
+    background-image: image(url("/usr/share/wlogout/icons/logout.png"));
+}
+
+#suspend {
+    background-image: image(url("/usr/share/wlogout/icons/suspend.png"));
+}
+
+#reboot {
+    background-image: image(url("/usr/share/wlogout/icons/reboot.png"));
+}
+
+#shutdown {
+    background-image: image(url("/usr/share/wlogout/icons/shutdown.png"));
+}

@@ -1,0 +1,59 @@
+{
+    "layer": "top",
+    "position": "left",
+    "width": 38,
+    "margin-top": 10,
+    "margin-bottom": 10,
+    "margin-left": 6,
+    "spacing": 8,
+    "modules-left": [
+        "hyprland/workspaces"
+    ],
+    "modules-center": [
+        "clock"
+    ],
+    "modules-right": [
+        "tray",
+        "hyprland/language",
+        "pulseaudio",
+        "network",
+        "battery"
+    ],
+    "hyprland/workspaces": {
+        "format": "{icon}",
+        "format-icons": {
+            "active": "◉",
+            "default": "○"
+        }
+    },
+    "hyprland/language": {
+        "format": "{}",
+        "format-en": "EN",
+        "format-ru": "RU"
+    },
+    "clock": {
+        "format": "{:%H\n%M\n──\n%d\n%m}",
+        "tooltip-format": "{:%d.%m.%Y}"
+    },
+    "pulseaudio": {
+        "format": "\n{volume}",
+        "format-muted": "\nX"
+    },
+    "network": {
+        "format-wifi": "",
+        "format-ethernet": "  ",
+        "format-disconnected": "  ",
+        "tooltip-format": "{essid}"
+    },
+    "battery": {
+        "format": "{icon}\n{capacity}",
+        "format-icons": ["", "", "", "", ""]
+    },
+    "tray": {
+        "spacing": 6
+    }
+}
+  "battery": {
+    "format": "  {capacity}%"
+  }
+}

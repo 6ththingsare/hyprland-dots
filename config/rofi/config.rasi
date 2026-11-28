@@ -1,0 +1,28 @@
+configuration{
+    modi: "drun";
+    show-icons: true;
+    terminal: "kitty";
+    drun-display-format: "{icon} {name}";
+    location: 0;
+    disable-history: false;
+    hide-scrollbar: true;
+
+}
+@theme "~/.config/rofi/menu.rasi"
+
+* {
+    /* theme-changer: begin */
+    bg:      #1a1c20;
+    bg-sel:  #141421;
+    fg:      #d3dae3;
+    fg-dim:  #666a73;
+    accent:  #420ed2;
+
+    background-color: transparent;
+    text-color:       @fg;
+    border-color:     #1e2024;
+    spacing:          0;
+    padding:          0;
+    margin:           0;
+    /* theme-changer: end */
+}
