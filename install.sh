@@ -1,6 +1,6 @@
 #!/bin/bash
 
-REPO_URL="https://github.com"
+REPO_URL="https://github.com/6ththingsare/hyprland-dots/tree/master"
 TEMP_DIR="/tmp/hyprland-dots-install"
 
 echo "==> Клонируем конфиги..."
@@ -28,4 +28,10 @@ if [ -d "$TEMP_DIR/wallpapers" ]; then
 fi
 
 rm -rf "$TEMP_DIR"
-echo "==> Готово! Перезапусти Waybar и выполни: hyprctl reload"
+
+echo "==> Применяем конфиг и перезапускаем панели..."
+hyprctl reload 2>/dev/null
+killall waybar 2>/dev/null && nohup waybar >/dev/null 2>&1 &
+killall swaync 2>/dev/null && nohup swaync >/dev/null 2>&1 &
+
+echo "==> Готово! Конфиг установлен и применён."
