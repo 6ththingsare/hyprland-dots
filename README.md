@@ -1,5 +1,7 @@
 hi! this is my hyprland dots in red colors
 
+![Uploading изображение.png…]()
+
 ### how to install:
 ```bash
 git clone https://github.com
