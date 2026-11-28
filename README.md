@@ -1,4 +1,5 @@
 hi! this is my hyprland dots in red colors
+![Screenshot](screenshot_20261128_144602.png)
 
 
 ### how to install:
